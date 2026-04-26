@@ -1,6 +1,3 @@
-```markdown
----
-
 ## ⚙️ Proceso realizado
 
 ### 1️⃣ Revisión de los datos
@@ -86,7 +83,3 @@ Uno de los principales aprendizajes fue que no basta con observar la cantidad de
 En conclusión, aunque algunos países han mostrado mejoras importantes, todavía se requiere fortalecer las estrategias de prevención, diagnóstico y tratamiento para avanzar hacia el cumplimiento de los objetivos globales de erradicación de la tuberculosis.
 
 Este trabajo también permitió reforzar habilidades técnicas en Python, análisis de datos y presentación de resultados de forma clara y útil para la toma de decisiones.
-
----
-```
-
